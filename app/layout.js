@@ -1,5 +1,8 @@
 import "./globals.css";
-import SessionRouteRestore from "./components/SessionRouteRestore";
+import ServiceNotice from "./components/ServiceNotice";
+import { serviceCutoff } from "../lib/serviceAvailability";
+
+export const dynamic = "force-dynamic";
 
 export const metadata = {
   title: "Hull Master",
@@ -24,11 +27,14 @@ export const viewport = {
 };
 
 export default function RootLayout({ children }) {
+  const cutoff = serviceCutoff();
+
   return (
     <html lang="en">
       <body>
-        <SessionRouteRestore />
-        {children}
+        <ServiceNotice cutoff={cutoff} initiallyDiscontinued={Date.now() >= cutoff}>
+          {children}
+        </ServiceNotice>
       </body>
     </html>
   );

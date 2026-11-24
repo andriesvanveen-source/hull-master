@@ -1,0 +1,62 @@
+.notice {
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  width: min(32rem, calc(100% - 2rem));
+  margin: auto;
+  padding: clamp(1.25rem, 5vw, 2rem);
+  border: 1px solid #d7e1e9;
+  border-radius: 1rem;
+  background: #fff;
+  color: #071b2e;
+  box-shadow: 0 1rem 3rem rgb(7 27 46 / 24%);
+}
+
+.notice::backdrop {
+  background: rgb(7 27 46 / 62%);
+}
+
+.notice h1,
+.notice h2 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+}
+
+.discontinued {
+  display: grid;
+  min-height: 100dvh;
+  place-items: center;
+  background: #071b2e;
+}
+
+.discontinued .notice {
+  position: static;
+}
+
+.notice a {
+  color: #0b3658;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+}
+
+.notice p {
+  margin: 0 0 1rem;
+  line-height: 1.55;
+}
+
+.notice form {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1.5rem;
+}
+
+.notice button {
+  border: 0;
+  border-radius: 0.5rem;
+  padding: 0.65rem 1rem;
+  background: #0b3658;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
