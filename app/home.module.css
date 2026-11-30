@@ -86,3 +86,8 @@
   .shell { padding-top: 40px; }
   .grid { grid-template-columns: 1fr; }
 }
+.subscription {
+  margin: 1rem 0 0;
+  font-size: 0.8rem;
+  text-align: center;
+}

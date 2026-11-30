@@ -33,6 +33,7 @@ export default function HomePage() {
         ))}
       </nav>
       <InstallAppButton />
+      <p className={styles.subscription}>Company subscription access until 31 May 2027.</p>
     </main>
   );
 }

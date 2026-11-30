@@ -4,7 +4,7 @@ import { serviceCutoff } from "./lib/serviceAvailability";
 export function middleware() {
   if (Date.now() >= serviceCutoff()) {
     return NextResponse.json(
-      { error: "Hull Master is discontinued until further notice." },
+      { error: "Hull Master access is suspended pending subscription renewal." },
       { status: 503, headers: { "Cache-Control": "no-store" } }
     );
   }

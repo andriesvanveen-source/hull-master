@@ -32,7 +32,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body>
-        <ServiceNotice cutoff={cutoff} initiallyDiscontinued={Date.now() >= cutoff}>
+        <ServiceNotice cutoff={cutoff} initialTime={Date.now()}>
           {children}
         </ServiceNotice>
       </body>
